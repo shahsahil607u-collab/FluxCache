@@ -1,0 +1,27 @@
+/* MainLayout Styles */
+
+.main-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-layout__content {
+  flex: 1;
+  padding: var(--spacing-2xl) 0;
+}
+
+.main-layout__footer {
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-color);
+  padding: var(--spacing-lg) 0;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+  .main-layout__content {
+    padding: var(--spacing-lg) 0;
+  }
+}

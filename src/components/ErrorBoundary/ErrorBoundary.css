@@ -1,0 +1,64 @@
+/* ErrorBoundary Styles */
+
+.error-boundary {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--bg-secondary, #f9fafb);
+}
+
+.error-boundary__content {
+  text-align: center;
+  max-width: 400px;
+}
+
+.error-boundary__icon {
+  color: #ef4444;
+  margin-bottom: 1.5rem;
+}
+
+.error-boundary__title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.75rem 0;
+}
+
+.error-boundary__message {
+  color: #6b7280;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.6;
+}
+
+.error-boundary__button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.error-boundary__button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .error-boundary {
+    background: #111827;
+  }
+  
+  .error-boundary__title {
+    color: #f3f4f6;
+  }
+  
+  .error-boundary__message {
+    color: #9ca3af;
+  }
+}
